@@ -11,7 +11,7 @@ data_TEMPL_ATTR
     _dictionary.title            TEMPL_ATTR
     _dictionary.class            Template
     _dictionary.version          2.0.1-dev
-    _dictionary.date             2026-06-30
+    _dictionary.date             2026-12-08
     _dictionary.uri              https://raw.githubusercontent.com/COMCIFS/Attribute_Templates/main/templ_attr.cif
     _dictionary.ddl_conformance  4.2.0
     _description.text
@@ -274,7 +274,7 @@ save_site_ssg_symmetry
     _description_example.detail
     .                    'no symmetry or translation to site'
     '4'                  '4th symmetry operation applied'
-    '7_6455'              '7th symmetry position; +a on x, -b on y'
+    '7_6455'             '7th symmetry position; +a on x, -b on y'
 
 save_
 
@@ -822,9 +822,9 @@ save_cromer_mann_coeff
     of the incident radiation in angstroms.
 
         Ref: International Tables for X-ray Crystallography (1974).
-	     Vol. IV, Table 2.2B
+         Vol. IV, Table 2.2B
         or   International Tables for Crystallography (2004).
-	     Vol. C, Tables 6.1.1.4 and 6.1.1.5.
+         Vol. C, Tables 6.1.1.4 and 6.1.1.5.
 ;
     _type.purpose                Number
     _type.source                 Assigned
@@ -1193,7 +1193,7 @@ save_display_colour
 
        Switched from _enumeration.def_index_id to _enumeration.def_index_ids.
 ;
-         2.0.1-dev                2026-06-30
+         2.0.1-dev                2026-12-08
 ;
        # Please add changes below and update date above until ready to release
        # next version.
