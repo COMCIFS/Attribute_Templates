@@ -1200,4 +1200,6 @@ save_display_colour
 
        Changed the lower enumeration range in the 'transf_matrix_id' save frame
        from 0 to 1.
+
+       Added structure_id_key and structure_id_key_no_linked save frames.
 ;
