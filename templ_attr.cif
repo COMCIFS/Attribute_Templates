@@ -520,7 +520,7 @@ save_label_comp
     _definition.update           2021-10-21
     _description.text
 ;
-     See label_component_0 description.
+     See _atom_site.label_component_0 description.
 ;
     _type.purpose                Encode
     _type.source                 Assigned
